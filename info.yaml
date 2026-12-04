@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  title:        "UPBC Cellular Automaton"      # Project title
+  author:       "M.Sc. Heriberto Orduño"                         # Your name
+  discord:      ""                             # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "8-cell cellular automaton with selectable rule (Rule 30, 90, 110 and any custom rule), random seed and speed control"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -11,7 +11,7 @@ project:
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_example"
+  top_module:  "tt_um_upbc_ca8"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
@@ -23,34 +23,34 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "RULE0"
+  ui[1]: "RULE1"
+  ui[2]: "RULE2"
+  ui[3]: "RUN"
+  ui[4]: "SEED_RANDOM"
+  ui[5]: "RESEED"
+  ui[6]: "SPEED0"
+  ui[7]: "SPEED1"
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "CELL0"
+  uo[1]: "CELL1"
+  uo[2]: "CELL2"
+  uo[3]: "CELL3"
+  uo[4]: "CELL4"
+  uo[5]: "CELL5"
+  uo[6]: "CELL6"
+  uo[7]: "CELL7"
 
-  # Bidirectional pins
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+  # Bidirectional pins (all used as inputs: custom rule byte)
+  uio[0]: "CUSTOM_RULE0"
+  uio[1]: "CUSTOM_RULE1"
+  uio[2]: "CUSTOM_RULE2"
+  uio[3]: "CUSTOM_RULE3"
+  uio[4]: "CUSTOM_RULE4"
+  uio[5]: "CUSTOM_RULE5"
+  uio[6]: "CUSTOM_RULE6"
+  uio[7]: "CUSTOM_RULE7"
 
 # Do not change!
 yaml_version: 6
